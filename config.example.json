@@ -1,0 +1,7 @@
+{
+  "appId": "your-app-id",
+  "appSecret": "your-app-secret",
+  "host": "127.0.0.1",
+  "port": 8787,
+  "upstream": "https://api.dandanplay.net"
+}
