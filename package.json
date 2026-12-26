@@ -1,0 +1,15 @@
+{
+  "name": "dandanplay-sign-proxy",
+  "version": "1.0.0",
+  "description": "Local signing proxy for the Dandanplay open danmaku API.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node proxy.mjs",
+    "test": "node --test"
+  }
+}
